@@ -1,0 +1,4 @@
+*.csv
+*.csv.*
+*.ics
+__pycache__/
